@@ -53,8 +53,8 @@ Integrated Prometheus metrics tracking API response times, ingestion success rat
 
 ## 📚 Documentation
 For deeper technical details, please refer to:
-- [Architecture & Math Logic](file:///Users/29emirhanerturk/Desktop/🫩/N-Tier/docs/architecture.md): Bottleneck formulas and Entity Resolution rationale.
-- [Operations & Recovery](file:///Users/29emirhanerturk/Desktop/🫩/N-Tier/docs/operations.md): Outbox manual recovery and troubleshooting.
+- [Architecture & Math Logic](docs/architecture.md): Bottleneck formulas and Entity Resolution rationale.
+- [Operations & Recovery](docs/operations.md): Outbox manual recovery and troubleshooting.
 - [API Reference](http://localhost:8000/docs): Comprehensive OpenAPI specifications.
 
 ## 🏗 Architecture Analysis
