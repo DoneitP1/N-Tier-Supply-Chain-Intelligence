@@ -4,7 +4,7 @@ Guide for maintaining and troubleshooting the N-Tier Intelligence platform.
 
 ## 1. Outbox Recovery Procedure
 
-The Outbox pattern ensures atomicity between PostgreSQL and Neo4j. If the Neo4j instance is unreachable, events accumulate in `outbox_events` with a `failed` or `pending` status.
+The transactional Outbox pattern records the PostgreSQL change and its outbox event in the same database transaction. Delivery to Neo4j is asynchronous and provides eventual consistency rather than a single atomic transaction spanning both databases. If Neo4j is unreachable, events accumulate in `outbox_events` with a `failed` or `pending` status.
 
 ### Automatic Retries
 - Events are retried automatically with **Exponential Backoff**.
